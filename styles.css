@@ -1,0 +1,25 @@
+body {
+background-color: #f8f9fa;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+h2, h3 {
+color: #0d6efd;
+}
+
+
+table th, table td {
+vertical-align: middle;
+}
+
+
+button {
+border-radius: 8px !important;
+}
+
+
+.completed {
+text-decoration: line-through;
+color: gray;
+}
